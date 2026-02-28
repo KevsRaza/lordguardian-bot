@@ -5,7 +5,7 @@ py-cord>=2.4.1
 # Database
 asyncpg>=0.29.0
 alembic>=1.13.0
-SQLAlchemy==2.0.46
+SQLAlchemy==2.0.47
 aiosqlite==0.22.1
 
 # Web Framework
