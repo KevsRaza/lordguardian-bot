@@ -1,5 +1,5 @@
 # Discord
-discord.py==2.6.4
+discord.py==2.7.1
 py-cord>=2.4.1
 
 # Database
