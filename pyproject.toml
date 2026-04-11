@@ -9,7 +9,7 @@ description = "Bot Discord de bienvenue avec dashboard"
 requires-python = ">=3.10"
 dependencies = [
     "discord.py>=2.3.2",
-    "py-cord>=2.4.1",
+    "py-cord>=2.7.1",
     "asyncpg>=0.29.0",
     "alembic>=1.13.0",
     "SQLAlchemy>=2.0.23",
